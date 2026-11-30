@@ -1,10 +1,12 @@
 ![Chitra Tiny · Udgam Labs](./assets/banner.png)
 
-**UDGAM LABS** · Text-to-image model · 212M parameters
-
 # Chitra Tiny
 
-A 212M-parameter English **text-to-image** model that makes 256×256 pictures from a sentence. Built by **Udgam Labs**. The image model was trained from scratch, on about 4.7 million public-domain and CC0 images. It runs on a laptop: about 3 seconds per image on an Apple-silicon Mac. *Chitra* (चित्र) means "picture".
+A 212M-parameter English **text-to-image** model that makes 256×256 pictures from a sentence.
+
+[Model page](https://udgamlabs.com/models/chitra-tiny) · [Hugging Face](https://huggingface.co/udgamlabs/Chitra-Tiny) · [Try it](https://udgamlabs.com/models/chitra-tiny#try) · [Visual walkthrough](https://udgamlabs.github.io/chitra-tiny/) · [Technical report](https://udgamlabs.com/research/chitra-tiny)
+
+Built by **Udgam Labs**. The image model was trained from scratch, on about 4.7 million public-domain and CC0 images. It runs on a laptop: about 3 seconds per image on an Apple-silicon Mac. *Chitra* (चित्र) means "picture".
 
 **Public release, 12 October 2026:** weights and model card on [Hugging Face](https://huggingface.co/udgamlabs/Chitra-Tiny), a [visual walkthrough](https://udgamlabs.github.io/chitra-tiny/), and code, examples and checksums in this repository. Apache-2.0.
 
@@ -128,4 +130,10 @@ Apache-2.0 for the weights, code and documentation. Chitra Tiny downloads and us
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
