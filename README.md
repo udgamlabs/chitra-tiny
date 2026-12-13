@@ -117,7 +117,7 @@ cd Chitra-Tiny && sed 's#udgamlabs/Chitra-Tiny/##' ../SHA256SUMS | shasum -a 256
 
 ## Licence
 
-Apache-2.0 for the weights, code and documentation. Chitra Tiny downloads and uses google/flan-t5-base (Apache-2.0) and stabilityai/sd-vae-ft-mse (MIT). The training images were released by their creators into the public domain or under CC0.
+Apache-2.0 for the weights, code and documentation. Chitra Tiny downloads and uses google/flan-t5-base (Apache-2.0) and stabilityai/sd-vae-ft-mse (MIT). The training images were dedicated under CC0 or marked public domain (PDM) by their source; the full set is public at [udgamlabs/chitra-tiny-data](https://huggingface.co/datasets/udgamlabs/chitra-tiny-data).
 
 ```bibtex
 @misc{chitratiny2026,
